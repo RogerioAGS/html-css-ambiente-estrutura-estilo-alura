@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semantica</title>
+</head>
+<!--<identificamos a seção do cabeçalho, que inclui o logo, a barra de busca e os links de 
+acesso. Para indicar o cabeçalho de um site ao navegador, utilizamos a tag header. Todo o 
+conteúdo do cabeçalho deve estar dentro dessa tag.>-->
+<body>
+    <header>
+        <!--<E também vamos definir o título da nossa página como "Semântica":>-->     
+        <!--<title>Semântica</title>-->
+        <!--<Dentro do header, podemos adicionar um título principal para a nossa página:>-->
+        <h1>Semântica HTML<h1>
+        <p>Todo o conteúdo de cabeçalho do site, sempre 
+        ficará dentro da tag <code>&lt;header&gt;</code></p>
+        <!--<A segunda tag que vamos aprender é a nav, responsável por indicar ao navegador que 
+        estamos inserindo uma lista de navegação. Sempre que houver um ou mais links, 
+        é importante indicar que uma seção de navegação está começando. A tag nav geralmente 
+        está dentro da tag header, pois faz parte do cabeçalho.>-->
+        <nav>
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+        </nav>
+    </header>
+    <!--<A próxima tag é a main, que indica ao navegador que a partir dali começa o conteúdo 
+    principal da página. O conteúdo principal deve estar sempre dentro da tag main, evitando 
+    incluir header e footer, que geralmente são repetidos entre as páginas do site.>-->
+    <main>
+    <!--<Após o main, temos as sections, que representam seções específicas de conteúdo 
+    dentro do main.>-->
+        <section>
+            <h2>Título da minha primeira seção</h2>
+            <p>texto de parágrafo</p>
+            <a href="#">link</a>
+        </section>
+    </main>
+    <!--<Utilizando a tag footer para o rodapé>-->
+    <footer>
+        <!--<Dentro do footer, podemos adicionar informações de contato, por exemplo:>-->    
+        <!--<p>Meu contato: 18937-4898</p>-->
+        <!--Ou, para dar ênfase ao número de contato, podemos usar a tag strong:>-->  
+        <p>Meu contato: <strong>18937-4898</strong></p>
+    </footer>
+    <!--<UDuas tags pouco usadas, mas importantes, são article e figure. A tag article é utilizada 
+    em blogs e fóruns para indicar artigos. Dentro de um article, podemos ter uma hierarquia 
+    semelhante à de uma section, com títulos, parágrafos e imagens. A tag figure é usada para 
+    imagens, permitindo adicionar significado com a tag figcaption, que descreve a imagem. 
+    É importante incluir o atributo alt para leitores de tela e para casos em que a imagem 
+    não carrega.>-->    
+    <article>
+        <h3></h3>
+        <p></p>
+        <img src="" alt="">
+    </article>
+   <!--<Para imagens, podemos usar a tag figure para adicionar uma legenda:>-->
+    <figure>
+        <img src="img/images.png" alt="Alura">
+        <figcaption>Alura</figcaption>
+    </figure>
+</body>
+</html>
